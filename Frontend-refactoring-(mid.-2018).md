@@ -1,4 +1,4 @@
-[WIP]
+> This is still work in progress!
 
 # General improvements for the UI
 
